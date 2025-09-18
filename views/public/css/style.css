@@ -1,0 +1,47 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.container {
+    flex: 1;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    border-radius: 4px;
+}
+
+/* Footer styles */
+footer {
+    margin-top: auto;
+}
+
+footer a:hover {
+    color: #f8f9fa !important;
+    text-decoration: underline !important;
+}
+
+.table th {
+    background-color: #343a40;
+    color: white;
+}
+
+.alert {
+    border-radius: 8px;
+}
